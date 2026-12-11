@@ -1,9 +1,9 @@
-- 👋 Hi, I’m Mohammed Hassan
-- 👀 I’m interested in iOS Development and software engineering 
+# Mohammed Hassan
 
-- 📫 How to reach me ...
-- Email : mohammed.hassan2036@gmail.com
-<!---
-gnik2036/gnik2036 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+iOS engineer with 8+ years building and shipping mobile apps, based in Cairo. I lead a team as acting tech lead and work across native iOS and Expo/React Native.
+
+## Selected work
+
+- [zikrly-app](https://github.com/gnik2036/zikrly-app) - Expo/React Native azkar app, 41 azkar across 12 categories, offline-first.
+- [PhotoTask](https://github.com/gnik2036/PhotoTask) - iOS, MVVM with input/output protocols and a protocol-driven request layer.
+- [movieTask](https://github.com/gnik2036/movieTask) - iOS, Coordinator pattern with explicit view-state modelling.
